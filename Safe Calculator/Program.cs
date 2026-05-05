@@ -5,14 +5,14 @@ string op = "&";
 double result = Calculate(a, b, op);
 Console.WriteLine(result);
 
-double Calculate(double num1, double num2, string op)
+static double Calculate(double num1, double num2, string op)
 {
     return op switch
     {
-        "+" => a + b,
-        "-" => a - b,
-        "*" => a * b,
-        "/" => a / b,
+        "+" => num1 + num2,
+        "-" => num1 - num2,
+        "*" => num1 * num2,
+        "/" => num1 / num2,
         _ => throw new ArgumentException("Operand isn't valid. Enter one of the following: +,-,*,/")
     };
 }
