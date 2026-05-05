@@ -5,8 +5,22 @@ string op = Console.ReadLine()!;
 Console.Write("Enter second number: "); 
 string rawB = Console.ReadLine()!;
 
-double result = Calculate(double.Parse(rawA), double.Parse(rawB), op);
-Console.WriteLine(result);
+try
+{
+    double num1 = double.Parse(rawA);
+    double num2 = double.Parse(rawB);
+    double result = Calculate(num1, num2, op);
+    Console.WriteLine(result);
+}
+catch(FormatException)
+{
+    Console.WriteLine("That's not a valid number.");
+}
+finally
+{
+    Console.WriteLine("Calculator session ended!");
+}
+
 
 static double Calculate(double num1, double num2, string op)
 {
