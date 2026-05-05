@@ -1,8 +1,11 @@
-﻿double a = 10;
-double b = 5;
-string op = "&";
+﻿Console.Write("Enter first number: "); 
+string rawA = Console.ReadLine()!; 
+Console.Write("Enter operator (+, -, *, /): "); 
+string op = Console.ReadLine()!; 
+Console.Write("Enter second number: "); 
+string rawB = Console.ReadLine()!;
 
-double result = Calculate(a, b, op);
+double result = Calculate(double.Parse(rawA), double.Parse(rawB), op);
 Console.WriteLine(result);
 
 static double Calculate(double num1, double num2, string op)
